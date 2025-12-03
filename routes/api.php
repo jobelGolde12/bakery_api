@@ -11,6 +11,15 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
+// Route for messaging feature
+Route::prefix('messages')->group(function () {
+Route::get('/', [MessagingController::class, 'index']);
+Route::post('/', [MessagingController::class, 'store']);
+});
+
+// get recommendation or suggestion message
+Route::get('/message-recommendations', [MessageRecommendationController::class, 'index']);
+
 // Profanity Filter API Routes
 Route::prefix('v1/profanity')->group(function () {
     // Get all profanity words
@@ -28,12 +37,4 @@ Route::prefix('v1/profanity')->group(function () {
     // Delete a profanity word
     Route::delete('/{id}', [ProfanityController::class, 'destroy']);
 });
-
-Route::prefix('messages')->group(function () {
-Route::get('/', [MessagingController::class, 'index']);
-Route::post('/', [MessagingController::class, 'store']);
-});
-
-
-Route::get('/message-recommendations', [MessageRecommendationController::class, 'index']);
 
