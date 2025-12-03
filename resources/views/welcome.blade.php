@@ -814,7 +814,7 @@
     </div>
 
     <!-- Messaging Feature Card -->
-<div class="card">
+<div class="card" style="margin-top: 5rem;">
     <div class="card-header">
         <div class="card-title">
             <div class="card-icon" style="background-color: rgba(139, 92, 246, 0.2); color: #8b5cf6;">
@@ -939,7 +939,7 @@
 </div>
 
 <!-- Messaging Feature Card -->
-<div class="card">
+<div class="card" style="margin-top: 5rem;">
     <div class="card-header">
         <div class="card-title">
             <div class="card-icon" style="background-color: rgba(139, 92, 246, 0.2); color: #8b5cf6;">
